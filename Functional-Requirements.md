@@ -47,5 +47,3 @@ FR23: The system shall notify employers when a candidate applies for a job vacan
 FR24: Candidates shall be able to track the status of their applications.
 
 FR25: Employers shall be able to manage (edit, update, or delete) their posted job vacancies.
-
-FR26: The platform shall allow employers to filter and shortlist applicants based on predefined criteria.
