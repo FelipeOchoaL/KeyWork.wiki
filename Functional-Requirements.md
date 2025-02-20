@@ -37,3 +37,15 @@ FR18: The platform should enable integration with ATS tools.
 FR19: The system shall implement user authentication and authorization to protect sensitive CV data.
 
 FR20: Employers shall have controlled access to candidate profiles.
+
+FR21: Employers shall be able to post job vacancies with descriptions and requirements.
+
+FR22: Candidates shall be able to apply for job vacancies directly through the platform.
+
+FR23: The system shall notify employers when a candidate applies for a job vacancy.
+
+FR24: Candidates shall be able to track the status of their applications.
+
+FR25: Employers shall be able to manage (edit, update, or delete) their posted job vacancies.
+
+FR26: The platform shall allow employers to filter and shortlist applicants based on predefined criteria.
